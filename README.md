@@ -4,12 +4,12 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0,001524,00D4FF,0a0a2e&height=300&section=header&text=HARSH%20VORTEX&fontSize=72&animation=fadeIn&fontColor=00D4FF&desc=Systems%20Architect%20%7C%20Agentic%20AI%20%7C%20Spatial%20Computing&descSize=18&descAlignY=68&stroke=00D4FF&strokeWidth=2" width="100%" />
 
 <!-- LIVE TYPING BANNER -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=800&color=00D4FF&center=true&vCenter=true&width=900&height=60&lines=%E2%9A%A1+SIH+2025+Internal+Rank+%234+%E2%80%94+EduScheduler;%F0%9F%8C%80+Founder+%26+CEO+%40+Codecyclon+Agency;%F0%9F%A4%96+Building+Autonomous+Agentic+AI+Systems;%E2%98%81%EF%B8%8F+Cloud-Native+%7C+Docker+%7C+AWS+%7C+Kubernetes;%F0%9F%95%B6%EF%B8%8F+Spatial+Computing+%7C+WebXR+%7C+Three.js;%F0%9F%9B%A1%EF%B8%8F+Zero-Trust+DevSecOps+Pipelines" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=800&color=00D4FF&center=true&vCenter=true&width=900&height=60&lines=%E2%9A%A1+SIH+2025+Internal+Rank+%234+%E2%80%94+EduScheduler;%F0%9F%8C%80+Founder+%26+CEO+%40+Codewode+Agency;%F0%9F%A4%96+Building+Autonomous+Agentic+AI+Systems;%E2%98%81%EF%B8%8F+Cloud-Native+%7C+Docker+%7C+AWS+%7C+Kubernetes;%F0%9F%95%B6%EF%B8%8F+Spatial+Computing+%7C+WebXR+%7C+Three.js;%F0%9F%9B%A1%EF%B8%8F+Zero-Trust+DevSecOps+Pipelines" alt="Typing SVG" />
 
 <!-- BADGES ROW -->
 <p align="center">
   <img src="https://img.shields.io/badge/SIH_2025-Rank_%234-gold?style=for-the-badge&logo=trophy&logoColor=black&labelColor=001524" />
-  <img src="https://img.shields.io/badge/Codecyclon-CEO_%26_Founder-00D4FF?style=for-the-badge&logo=rocket&logoColor=black&labelColor=001524" />
+  <img src="https://img.shields.io/badge/Codewode-CEO_%26_Founder-00D4FF?style=for-the-badge&logo=rocket&logoColor=black&labelColor=001524" />
   <img src="https://img.shields.io/badge/B.Tech-FOET_Engineer-blue?style=for-the-badge&logo=graduation-cap&logoColor=white&labelColor=001524" />
 </p>
 
@@ -29,7 +29,7 @@
 ```yaml
 NAME        : Harsh (alias: VortexFury)
 ROLE        : Systems Architect · Agentic AI Engineer · Spatial Developer
-AFFILIATION : Founder @ Codecyclon | B.Tech @ INVERTIS UNIVERSITY (ID: Bcs2023119)
+AFFILIATION : Founder @ Codewode | B.Tech @ INVERTIS UNIVERSITY (ID: Bcs2023119)
 ACHIEVEMENT : SIH 2025 Internal Rank #4 — EduScheduler (AI-driven timetabling)
 MISSION     : Engineering systems at the intersection of intelligence, infrastructure & immersion
 CURRENT_OPS : Autonomous AI Agents · LLMOps · WebXR · Cloud-Native Deployments
@@ -162,7 +162,7 @@ STATUS      : [ ██████████ ] ACTIVELY BUILDING
 
 ---
 
-### 🌀 Codecyclon — Software Agency
+### 🌀 Codewode — Software Agency
 > High-concurrency digital ecosystems. Full-stack builds, agentic AI integrations, cloud deployments, and spatial computing experiences — all under one roof.
 
 `Next.js` `Node.js` `AWS` `n8n` `Three.js`
@@ -172,7 +172,7 @@ STATUS      : [ ██████████ ] ACTIVELY BUILDING
 | Project | What it is | Stack | Stars · Forks |
 |:---|:---|:---|:---|
 | [🚀 **RoomPartner**](https://github.com/HarshVortex/roompartner) — live at [roompartner-one.vercel.app](https://roompartner-one.vercel.app) | Broker-free platform to find a compatible room partner and a room, plus household rentals. Real sign-in, live database, no middleman. | `Next.js` `Supabase` `shadcn/ui` | [![Stars](https://img.shields.io/github/stars/HarshVortex/roompartner?style=flat-square&color=00D4FF&labelColor=001524)](https://github.com/HarshVortex/roompartner/stargazers) [![Forks](https://img.shields.io/github/forks/HarshVortex/roompartner?style=flat-square&color=00D4FF&labelColor=001524)](https://github.com/HarshVortex/roompartner/network/members) |
-| [🌀 **Codecyclon**](https://github.com/HarshVortex/Codecyclon) | Software agency — full-stack builds, agentic AI integrations, cloud deployments. | `Next.js` `Node.js` `AWS` | [![Stars](https://img.shields.io/github/stars/HarshVortex/Codecyclon?style=flat-square&color=00D4FF&labelColor=001524)](https://github.com/HarshVortex/Codecyclon/stargazers) [![Forks](https://img.shields.io/github/forks/HarshVortex/Codecyclon?style=flat-square&color=00D4FF&labelColor=001524)](https://github.com/HarshVortex/Codecyclon/network/members) |
+| [🌀 **Codewode**](https://github.com/harshvortex/codewode) | Software agency — full-stack builds, agentic AI integrations, cloud deployments. | `Next.js` `Node.js` `AWS` | [![Stars](https://img.shields.io/github/stars/harshvortex/codewode?style=flat-square&color=00D4FF&labelColor=001524)](https://github.com/harshvortex/codewode/stargazers) [![Forks](https://img.shields.io/github/forks/harshvortex/codewode?style=flat-square&color=00D4FF&labelColor=001524)](https://github.com/harshvortex/codewode/network/members) |
 
 ---
 
@@ -240,8 +240,8 @@ STATUS      : [ ██████████ ] ACTIVELY BUILDING
 <a href="mailto:harshvortex001@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-Transmit-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=001524" />
 </a>
-<a href="https://codecyclon.com">
-  <img src="https://img.shields.io/badge/Codecyclon-Agency_Portal-00D4FF?style=for-the-badge&logo=globe&logoColor=black&labelColor=001524" />
+<a href="https://github.com/harshvortex/codewode">
+  <img src="https://img.shields.io/badge/Codewode-Agency_Portal-00D4FF?style=for-the-badge&logo=globe&logoColor=black&labelColor=001524" />
 </a>
 
 <br/><br/>
@@ -284,7 +284,7 @@ STATUS      : [ ██████████ ] ACTIVELY BUILDING
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0,001524,00D4FF,0a0a2e&height=120&section=footer&animation=fadeIn" width="100%" />
 
-<sub><b>⚡ Engineered with precision by HarshVortex · © Codecyclon</b></sub>
+<sub><b>⚡ Engineered with precision by HarshVortex · © Codewode</b></sub>
 
 </div> 
 
